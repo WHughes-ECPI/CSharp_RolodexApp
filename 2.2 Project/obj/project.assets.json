@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\whgoa\\OneDrive\\Documents\\ECPI\\2025\\Term 8\\SDC320L Advanced Object-Oriented Programming with C#\\Source\\1.5 Project\\1.5 Project\\1.5 Project.csproj",
-      "projectName": "1.5 Project",
-      "projectPath": "C:\\Users\\whgoa\\OneDrive\\Documents\\ECPI\\2025\\Term 8\\SDC320L Advanced Object-Oriented Programming with C#\\Source\\1.5 Project\\1.5 Project\\1.5 Project.csproj",
+      "projectUniqueName": "C:\\Users\\whgoa\\OneDrive\\Documents\\ECPI\\2025\\Term 8\\SDC320L Advanced Object-Oriented Programming with C#\\Source\\2.2 Project\\2.2 Project\\2.2 Project.csproj",
+      "projectName": "2.2 Project",
+      "projectPath": "C:\\Users\\whgoa\\OneDrive\\Documents\\ECPI\\2025\\Term 8\\SDC320L Advanced Object-Oriented Programming with C#\\Source\\2.2 Project\\2.2 Project\\2.2 Project.csproj",
       "packagesPath": "C:\\Users\\whgoa\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\whgoa\\OneDrive\\Documents\\ECPI\\2025\\Term 8\\SDC320L Advanced Object-Oriented Programming with C#\\Source\\1.5 Project\\1.5 Project\\obj\\",
+      "outputPath": "C:\\Users\\whgoa\\OneDrive\\Documents\\ECPI\\2025\\Term 8\\SDC320L Advanced Object-Oriented Programming with C#\\Source\\2.2 Project\\2.2 Project\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\whgoa\\AppData\\Roaming\\NuGet\\NuGet.Config"
