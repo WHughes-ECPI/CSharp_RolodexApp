@@ -1,0 +1,43 @@
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\obj\Debug\net9.0\4.2 Project.csproj.AssemblyReference.cache
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\obj\Debug\net9.0\4.2 Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\obj\Debug\net9.0\4.2 Project.AssemblyInfoInputs.cache
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\obj\Debug\net9.0\4.2 Project.AssemblyInfo.cs
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\obj\Debug\net9.0\4.2 Project.csproj.CoreCompileInputs.cache
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\obj\Debug\net9.0\4.2 Project.sourcelink.json
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\4.2 Project.exe
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\4.2 Project.deps.json
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\4.2 Project.runtimeconfig.json
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\4.2 Project.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\4.2 Project.pdb
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\EntityFramework.SqlServer.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\EntityFramework.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\System.Data.SQLite.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\System.Data.SqlClient.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\System.Data.SQLite.EF6.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\win-arm64\native\sni.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\win-x64\native\sni.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\win-x86\native\sni.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\bin\Debug\net9.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\obj\Debug\net9.0\4.2 Proj.5CC9FA4E.Up2Date
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\obj\Debug\net9.0\4.2 Project.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\obj\Debug\net9.0\refint\4.2 Project.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\obj\Debug\net9.0\4.2 Project.pdb
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\obj\Debug\net9.0\4.2 Project.genruntimeconfig.cache
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\4.2 Project\obj\Debug\net9.0\ref\4.2 Project.dll
