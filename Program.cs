@@ -1,7 +1,7 @@
 ﻿/************************************************************************** 
  * Author: Will Hughes
- * Date: 11/1/2025
- * SDC320L Week 4 Project
+ * Date: 11/7/2025
+ * SDC320L Week 5 Project
  * 
  * This is the main Program for my Rolodex/Contacts console application.
  * This is the expanded Program for Week 4 including abstraction and 
@@ -27,39 +27,6 @@ namespace RolodexApp
 
             var contacts = new ContactsRepository("rolodex.db");
 
-            //Seed data into each class type
-            var all = contacts.GetAll();
-            if (all.Count == 0)
-            {
-
-
-                //Business
-                contacts.Add(new BusinessContact(id: 0, first: "Alyssa", last: "Chen", phone: "555-0102",
-                            email: "alyssa.chen@example.com", company: "Example Analytics", title: "Senior Analyst"));
-
-                contacts.Add(new BusinessContact(id: 0, first: "Rohan", last: "Patel", phone: "555-0129",
-                            email: "rohan.patel@example.com", company: "Google Cloud", title: "Solutions Architect"));
-
-                //Family             
-                contacts.Add(new FamilyContact(id: 0, first: "Marisol", last: "Diaz", phone: "555-0197",
-                            email: "marisol.diaz@example.com", relationship: "Cousin", birthday: new DateTime(DateTime.Now.Year, 11, 14)));
-
-                //Friend
-                contacts.Add(new FriendContact(id: 0, first: "Nate", last: "Kim", phone: "555-0175",
-                            email: "nk@example.com", nickname: "N8", socialHandle: "natek"));
-
-                //Minimal Overloads
-                contacts.Add(new FriendContact("Jordan", "Nguyen"));
-                contacts.Add(new FamilyContact("Priya", "Singh"));
-                contacts.Add(new BusinessContact("Diego", "Martinez"));
-                contacts.Add(new FriendContact("Sofia", "Lopez"));
-            }
-
-            // Copy Constructor example
-            var baseBiz = new BusinessContact(0, "Sam", "Taylor", "555-0147", "sam.taylor@example.com", "Tech Solutions", "Developer");
-            var copyBiz = new BusinessContact(baseBiz) { Title = "Senior Developer" };
-            contacts.Add(baseBiz);
-            contacts.Add(copyBiz);
 
             bool running = true;
             while (running)
@@ -69,7 +36,6 @@ namespace RolodexApp
                 Console.WriteLine("2) Update a contact");
                 Console.WriteLine("3) Delete a contact");
                 Console.WriteLine("4) Display all contacts"); //virtual override polymorphism
-                Console.WriteLine("5) Display via interface"); //(IContactDisplay polymorphism);
                 Console.WriteLine("0) Exit");
                 Console.Write("Choose: ");
 
@@ -179,17 +145,6 @@ namespace RolodexApp
                         contacts.DisplayContacts();
                         break;
 
-                    case "5":
-                        //Polymorphism via interface
-                        var display = new List<IContactDisplay>
-                        {
-                            new BusinessContact(0, "Priya", "Singh", "555-0190", "priya.singh@exmaple.com", "Tailwind Traders", "PM"),
-                            new FamilyContact(0, "Diego", "Martinez", "555-0193", "diego.martinez@example.com", "Brother", new DateTime(DateTime.Now.Year, 12, 03)),
-                            new FriendContact(0, "Sofia", "Lopez", "555-0177", "sofia.lopez@example.com", "Sofi", "sofiaL")
-                        };
-
-                        ContactsList.DisplayFromInterface(display);
-                        break;
 
                     case "0":
                         running = false;
@@ -198,7 +153,7 @@ namespace RolodexApp
 
                     //catch for invalid menu choice
                     default:
-                        Console.WriteLine("Please choose 0, 1, 2, 3, 4, or 5.");
+                        Console.WriteLine("Please choose 0, 1, 2, 3, or 4.");
                         break;
 
                 }

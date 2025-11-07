@@ -1,7 +1,7 @@
 /************************************************************************** 
  * Author: Will Hughes
- * Date: 11/1/2025
- * SDC320L Week 4 Project
+ * Date: 11/7/2025
+ * SDC320L Week 5 Project
  * 
  *
  */
@@ -275,32 +275,46 @@ namespace RolodexApp
             return contacts;
         }
 
-        public bool UpdateContact(int contactID, string newFirst, string newLast, string newPhone,
-                        string newEmail)
+        // ContactsRepository.cs
+        public bool UpdateContact(int contactID, string newFirst, string newLast, string newPhone, string newEmail)
         {
             using var conn = new SQLiteConnection(_connectionString);
             conn.Open();
 
-            var cmd = conn.CreateCommand();
-            cmd.CommandText = @"
-                UPDATE Contacts
-                SET FirstName = @FirstName,
-                    LastName = @LastName,
-                    Phone = @Phone,
-                    Email = @Email
-                WHERE ContactID = @ContactID;";
+            // 1) Read existing row
+            using (var read = conn.CreateCommand())
+            {
+                read.CommandText = "SELECT FirstName, LastName, Phone, Email FROM Contacts WHERE ContactID = @id;";
+                read.Parameters.AddWithValue("@id", contactID);
 
-            cmd.Parameters.AddWithValue("@FirstName", newFirst);
-            cmd.Parameters.AddWithValue("@LastName", newLast);
-            cmd.Parameters.AddWithValue("@Phone", newPhone);
-            cmd.Parameters.AddWithValue("@Email", newEmail);
-            cmd.Parameters.AddWithValue("@ContactID", contactID);
+                using var r = read.ExecuteReader();
+                if (!r.Read()) return false;
 
-            
+                // 2) Coalesce blanks to existing values
+                string fn = string.IsNullOrWhiteSpace(newFirst) ? r.GetString(0) : newFirst;
+                string ln = string.IsNullOrWhiteSpace(newLast)  ? r.GetString(1) : newLast;
+                string ph = string.IsNullOrWhiteSpace(newPhone) ? r.GetString(2) : newPhone;
+                string em = string.IsNullOrWhiteSpace(newEmail) ? r.GetString(3) : newEmail;
 
-            int rowsAffected = cmd.ExecuteNonQuery();
-            return rowsAffected > 0;
+                // 3) Update with the final values
+                using var upd = conn.CreateCommand();
+                upd.CommandText = @"
+                    UPDATE Contacts
+                    SET FirstName = @fn,
+                        LastName  = @ln,
+                        Phone     = @ph,
+                        Email     = @em
+                    WHERE ContactID = @id;";
+                upd.Parameters.AddWithValue("@fn", fn);
+                upd.Parameters.AddWithValue("@ln", ln);
+                upd.Parameters.AddWithValue("@ph", ph);
+                upd.Parameters.AddWithValue("@em", em);
+                upd.Parameters.AddWithValue("@id", contactID);
+
+                return upd.ExecuteNonQuery() > 0;
+            }
         }
+
 
         public bool DeleteContact(int contactID)
         {
@@ -318,8 +332,8 @@ namespace RolodexApp
         public void DisplayContacts()
         {
             var list = GetAll();
-            Console.WriteLine("ID   Last, First         Phone           Email                      [Category]  Extras…");
-            Console.WriteLine("---- ------------------- --------------- -------------------------- ----------- ------------------------------------");
+            Console.WriteLine("ID   Last, First           Phone           Email                      [Category]  Extras…");
+            Console.WriteLine("---- --------------------- --------------- -------------------------- ----------- ------------------------------------");
             foreach (var c in list)
                 Console.WriteLine(c.ToDisplayRow());
         }

@@ -1,7 +1,7 @@
 /************************************************************************** 
  * Author: Will Hughes
- * Date: 11/1/2025
- * SDC320L Week 4 Project
+ * Date: 11/7/2025
+ * SDC320L Week 5 Project
  * 
  * This is the FriendContact class for my Rolodex/Contacts console application.
  * Adds the Nickname and SocialHandle properties to the base Contact Class output.

@@ -1,7 +1,7 @@
 /************************************************************************** 
  * Author: Will Hughes
- * Date: 11/1/2025
- * SDC320L Week 4 Project
+ * Date: 11/7/2025
+ * SDC320L Week 5 Project
  * 
  * This is the Contact class for my Rolodex/Contacts console application.
  * Sets the base Contact information and display output format
@@ -48,10 +48,10 @@ namespace RolodexApp
         {
             string id = ContactID.ToString().PadRight(4);
             string name = ($"{LastName}, {FirstName}").PadRight(21);
-            string ph = (Phone ?? "").PadRight(14);
+            string ph = (Phone ?? "").PadRight(15);
             string em = (Email ?? "").PadRight(26);
-            string cat = $"[{GetCategory()}]".PadRight(12);
-            return $"{id} {name} {ph} {em} {cat}";
+            string cat = $"[{GetCategory()}]".PadRight(11);
+            return $"{id} {name} {ph} {em} {cat} {FormatExtras()}";
         }
 
         public override string ToString() => ToDisplayRow();
@@ -153,8 +153,8 @@ namespace RolodexApp
 
         private static void PrintHeader()
         {
-            Console.WriteLine("ID   Last, First         Phone           Email                      [Category]  Extras…");
-            Console.WriteLine("---- ------------------- --------------- -------------------------- ----------- ------------------------------------");
+            Console.WriteLine("ID   Last, First           Phone           Email                      [Category]  Extras…");
+            Console.WriteLine("---- --------------------- --------------- -------------------------- ----------- ------------------------------------");
         }
     }
 }

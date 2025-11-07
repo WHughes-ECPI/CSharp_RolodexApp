@@ -1,7 +1,7 @@
 /************************************************************************** 
  * Author: Will Hughes
- * Date: 11/1/2025
- * SDC320L Week 4 Project
+ * Date: 11/7/2025
+ * SDC320L Week 5 Project
  * 
  * This is the Contact class for my Rolodex/Contacts console application.
  * Adds the Relationship and Birthday properties to the base Contact Class output.
