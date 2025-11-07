@@ -12,3 +12,4 @@ C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Orien
 C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\1.5 Project\1.5 Project\obj\Debug\net9.0\1.5 Project.pdb
 C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\1.5 Project\1.5 Project\obj\Debug\net9.0\1.5 Project.genruntimeconfig.cache
 C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\1.5 Project\1.5 Project\obj\Debug\net9.0\ref\1.5 Project.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320L Advanced Object-Oriented Programming with C#\Source\1.5 Project\1.5 Project\obj\Debug\net9.0\1.5 Project.sourcelink.json

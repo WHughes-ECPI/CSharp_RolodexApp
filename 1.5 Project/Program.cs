@@ -1,13 +1,130 @@
 ﻿/************************************************************************** 
  * Author: Will Hughes
- * Date: 2025-10-12
+ * Date: 2025-10-16
  * SDC320L
- * Project Week 1
+ * Project Week 2
  * 
  * This is the main Program for my Rolodex/Contacts console application.
+ * This is the expanded Program for Week 2 including Interface and 
+ * polymorphism introduced.
  */
 
 using System;
+
+public interface IContactDisplay
+{
+    //Returns a single formatted line for table-like listing
+    string ToDisplayRow();
+
+    //Returns the category label for the contact
+    string GetCategory();
+}
+
+public class Contact : IContactDisplay
+{
+    public int ContactID { get; set; }
+
+    public string FirstName { get; set; } = string.Empty;
+    public string LastName { get; set; } = string.Empty;
+    public string Phone { get; set; } = string.Empty;
+    public string Email { get; set; } = string.Empty;
+
+    public Contact(int id, string first, string last, string phone, string email)
+    {
+        ContactID = id;
+        FirstName = first ?? string.Empty;
+        LastName = last ?? string.Empty;
+        Phone = phone ?? string.Empty;
+        Email = email ?? string.Empty;
+    }
+
+    public string FullName => $"{FirstName} {LastName}".Trim();
+
+    public virtual string GetCategory() => "General";
+
+    public virtual string ToDisplayRow()
+    {
+        string id = ContactID.ToString().PadRight(4);
+        string name = ($"{LastName}, {FirstName}").PadRight(21);
+        string ph = (Phone ?? "").PadRight(14);
+        string em = (Email ?? "").PadRight(26);
+        string cat = $"[{GetCategory()}]".PadRight(12);
+        return $"{id} {name} {ph} {em} {cat}";
+    }
+}
+
+//Using inheritance for specialized contacts
+public class BusinessContact : Contact
+{
+    public string Company { get; set; } = string.Empty;
+    public string Title { get; set; } = string.Empty;
+
+    public BusinessContact(
+            int id, string first, string last, string phone, string email, string company, string title)
+            : base(id, first, last, phone, email)
+    {
+        Company = company ?? string.Empty;
+        Title = title ?? string.Empty;
+    }
+    public override string GetCategory() => "Business";
+
+
+    public override string ToDisplayRow()
+    {
+        //Overrides base formatting to include company/title through polymorphism
+        string baseRow = base.ToDisplayRow();
+        string company = $" {Company}".PadRight(18);
+        string title = $" {Title}".PadRight(18);
+        return $"{baseRow} {company} {title}";
+    }
+
+}
+
+public class FamilyContact : Contact
+{
+    public string Relationship { get; set; } = "Family";
+
+    public FamilyContact(
+            int id, string first, string last, string phone, string email,
+            string relationship) : base(id, first, last, phone, email)
+    {
+        Relationship = relationship ?? "Family";
+    }
+
+    public override string GetCategory() => "Family";
+
+    public override string ToDisplayRow()
+    {
+        //Adds the relationship parameter using polymorphism
+        string baseRow = base.ToDisplayRow();
+        string rel = $" {Relationship}".PadRight(18);
+        return $"{baseRow} {rel}";
+    }
+}
+
+public class FriendContact : Contact
+{
+    public string Nickname { get; set; } = string.Empty;
+
+    public FriendContact(
+            int id, string first, string last, string phone, string email,
+            string nickname) : base(id, first, last, phone, email)
+    {
+        Nickname = nickname ?? string.Empty;
+    }
+
+    public override string GetCategory() => "Friend";
+
+
+    public override string ToString()
+    {
+        //Adds nickname parameter utilizing polymorphism
+        string baseRow = base.ToDisplayRow();
+        string nick = string.IsNullOrWhiteSpace(Nickname) ? "" : $" \"{Nickname}\"";
+        nick = nick.PadRight(18);
+        return $"{baseRow} {nick}";
+    }  
+}
 
 public class Program
 {
@@ -42,22 +159,26 @@ public class Program
                     //Add command
                     Console.Write("First name: ");
                     string first = Console.ReadLine();
-                    if(string.IsNullOrEmpty(first)) {
+                    if (string.IsNullOrEmpty(first))
+                    {
                         first = "blank";
                     }
                     Console.Write("Last name: ");
                     string last = Console.ReadLine();
-                    if (string.IsNullOrEmpty(last)){
+                    if (string.IsNullOrEmpty(last))
+                    {
                         last = "blank";
                     }
                     Console.Write("Phone Number: ");
                     string phone = Console.ReadLine();
-                    if (string.IsNullOrEmpty(phone)){
+                    if (string.IsNullOrEmpty(phone))
+                    {
                         phone = "blank";
                     }
                     Console.Write("Email: ");
                     string email = Console.ReadLine();
-                    if (string.IsNullOrEmpty(email)){
+                    if (string.IsNullOrEmpty(email))
+                    {
                         email = "blank";
                     }
 
@@ -78,7 +199,7 @@ public class Program
                         string newPhone = Console.ReadLine();
                         Console.Write("New email (leave blank to keep current): ");
                         string newEmail = Console.ReadLine();
-                        
+
                         bool ok = contacts.UpdateContact(upID, newFirst, newLast, newPhone, newEmail);
                         Console.WriteLine(ok ? "Contact updated" : "Contact not found");
                     }
