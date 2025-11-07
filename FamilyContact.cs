@@ -36,7 +36,7 @@ namespace RolodexApp
         protected override string FormatExtras()
         {
             string rel = $" {Relationship}".PadRight(18);
-            string bday = (Birthday.HasValue ? $" {Birthday.Value:MM/dd}" : " ").PadRight(12);
+            string bday = (Birthday.HasValue ? $" {Birthday.Value:MM/dd/yyyy}" : " ").PadRight(12);
             return $"{rel} {bday}";
         }
     }
